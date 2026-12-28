@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dhiya's Portfolio - Contact</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dhiya's Contact: send me a message through the form or find my email and GitHub ">
+</head>
+
+<body>
+    <!--Header-->
+    <header>
+        <p>Dhiya's Portfolio</p>
+        <nav aria-label="Main menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!--Main-->
+    <main>
+        <h1>Contact me</h1>
+        <p>Have a question or want to talk about a project? Send a message with the form below.</p>
+        <!--Message form section-->
+        <section id="message-form">
+            <h2>Send a message</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Your details</legend>
+                    <p>
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="e.g Dhiya">
+                    </p>
+                    <p>
+                        <label for="mail">Email</label>
+                        <input type="email" id="mail" name="email" required placeholder="e.g example@gmail.com">
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Your message</legend>
+                    <p>
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" list="subjects" required>
+                        <datalist id="subjects">
+                            <option value="Project question"></option>
+                            <option value="Collaboration"></option>
+                            <option value="Just saying hi"></option>
+                        </datalist>
+                    </p>
+                    <p>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" minlength="10" required
+                            placeholder="You can leave your message here!"></textarea>
+                    </p>
+                </fieldset>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+        <!--Other ways to contact section-->
+        <section id="other">
+            <h2>Other ways to reach me</h2>
+            <address>
+                <ul>
+                    <li>Email: <a href="mailto:dhiyamurugan@gmail.com">dhiyamurugan@gmail.com</a></li>
+                    <li>GitHub: <a href="https://github.com/dhiyamurugan22" target="_blank"
+                            rel="noopener">dhiyamurugan22</a></li>
+                </ul>
+            </address>
+        </section>
+    </main>
+    <!--Footer-->
+    <footer>
+        <p>&copy; 2026 Dhiya</p>
+    </footer>
+</body>
+
+</html>
